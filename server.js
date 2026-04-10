@@ -12,7 +12,9 @@ const factionsRoutes = require('./server/routes/factions');
 const miniaturesRoutes = require('./server/routes/miniatures');
 
 mongoose
-  .connect('mongodb+srv://taeshinoberu_db_user:e6D59YvHqMWQoVrB@warhammer.c244zny.mongodb.net/')
+  .connect(
+    'mongodb+srv://taeshinoberu_db_user:e6D59YvHqMWQoVrB@warhammer.c244zny.mongodb.net/warhammer',
+  )
   .then(() => {
     console.log('Connected to database.');
   })

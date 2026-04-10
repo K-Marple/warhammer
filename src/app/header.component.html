@@ -8,10 +8,10 @@
                 <li routerLinkActive="active" class="dropdown" warhammerDropdown>
                     <a routerLink="/factions" class="dropdown-toggle">Factions <span class="caret"></span></a>
                     <ul class="dropdown-menu">
-                        <li routerLinkActive="active"><a routerLink="/factions/:id" style="cursor:pointer;">Adeptus Mechanicus</a></li>
-                        <li routerLinkActive="active"><a routerLink="/factions/:id" style="cursor:pointer;">Tyranids</a></li>
+                        <li routerLinkActive="active" *ngFor="let faction of factions"><a [routerLink]="['/factions', faction.id - 1]" style="cursor:pointer;">{{ faction.name }}</a></li>
                     </ul>
                 </li>
+                <li routerLinkActive="active"><a routerLink="/miniatures" style="cursor:pointer;">Miniatures</a></li>
                 <li><a href="https://www.warhammer.com/en-US/home" target="_blank" rel="noopener">Shop on Warhammer</a></li>
             </ul>
         </div>

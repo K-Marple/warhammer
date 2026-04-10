@@ -16,19 +16,13 @@ export class FactionService {
     constructor(private http: HttpClient) {}
 
     getFactions() {
-        this.http.get<Faction[]>(
+        this.http.get<{ factions: Faction[] }>(
             "http://localhost:3000/factions"
         ).subscribe(
-            (factions: Faction[]) => {
-                this.factions = factions;
-                console.log(factions);
+            (response) => {
+                this.factions = response.factions;
                 this.maxFactionId = this.getMaxId();
-                this.factions.sort((fact1, fact2) => {
-                    if (fact1.name < fact2.name) return -1;
-                    if (fact1.name > fact2.name) return 1;
-                    return 0;
-                })
-                this.factionChangedEvent.next(this.factions.slice());
+                this.sortAndSend();
             },
             (error: any) => {
                 console.error(error);

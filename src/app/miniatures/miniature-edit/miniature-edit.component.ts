@@ -43,6 +43,7 @@ export class MiniatureEditComponent {
     const value = form.value;
     const newMiniature = new Miniature(
       value.id,
+      value.factionId,
       value.name,
       value.img, 
       value.own,

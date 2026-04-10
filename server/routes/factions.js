@@ -1,7 +1,7 @@
 const express = require('express');
 const router = express.Router();
 
-const idGenerator = require('./idGenerator');
+const idGenerator = require('./sequenceGenerator');
 const Faction = require('../models/faction');
 
 router.get('/', (req, res, next) => {

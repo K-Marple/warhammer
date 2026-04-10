@@ -16,18 +16,13 @@ export class MiniatureService {
     constructor(private http: HttpClient) {}
 
     getMiniatures() {
-        this.http.get<Miniature[]>(
+        this.http.get<{ miniatures: Miniature[] }>(
             "http://localhost:3000/miniatures"
         ).subscribe(
-            (miniatures: Miniature[]) => {
-                this.miniatures = miniatures;
+            (response) => {
+                this.miniatures = response.miniatures;
                 this.maxMiniatureId = this.getMaxId();
-                this.miniatures.sort((mini1, mini2) => {
-                    if (mini1.name < mini2.name) return -1;
-                    if (mini1.name > mini2.name) return 1;
-                    return 0;
-                })
-                this.miniatureChangedEvent.next(this.miniatures.slice());
+                this.sortAndSend();
             },
             (error: any) => {
                 console.error(error);

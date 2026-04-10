@@ -1,5 +1,6 @@
 export class Miniature {
     public id: string;
+    public factionId: string;
     public name: string;
     public img: string;
     public own: boolean;
@@ -16,6 +17,7 @@ export class Miniature {
 
     constructor(
         id:string, 
+        factionId: string,
         name:string, 
         img:string, 
         own:boolean,
@@ -31,6 +33,7 @@ export class Miniature {
         save:string
     ) {
         this.id = id;
+        this.factionId = factionId;
         this.name = name;
         this.img = img;
         this.own = own;
