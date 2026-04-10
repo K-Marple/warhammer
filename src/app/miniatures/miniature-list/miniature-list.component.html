@@ -1,0 +1,16 @@
+<div class="panel panel-default">
+  <div class="panel-heading">
+    <div class="row pad-left-right">
+      <span class="pull-left title">Miniatures</span>
+      <a [routerLink]="['new']" class="btn btn-success pull-right">Add Miniature</a>
+    </div>
+  </div>
+  <div class="panel-body">
+    <div class="center-panel">
+      <warhammer-miniature-item
+        *ngFor="let miniature of miniatures; let i = index"
+        [miniature]="miniature"
+        [index]="i"></warhammer-miniature-item>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,70 @@
+<div class="panel panel-default" xmlns="http://www.w3.org/1999/html">
+  <div class="panel-heading">
+    <div class="row pad-all">
+      <h2 class="title margin-left-right">{{ miniature.name }}</h2>
+      <img [src]="miniature.img" alt="{{ miniature.name }}" class="img-responsive">
+      <div class="row pull-right margin-left-right">
+        <a class="btn btn-info" [routerLink]="['/miniatures', id, 'edit']">Edit</a>
+        <a class="btn btn-danger" (click)="onDelete()">Delete</a>
+      </div>
+    </div>
+  </div>
+  <div class="panel-body">
+    <div class="pad-left-right">
+      <div class="row">
+          <label>Own:</label>
+          <span class="label-value">{{ miniature.own }}</span>
+        </div>
+        <br>
+        <div class="row">
+          <label>Points Value:</label>
+          <span class="label-value">{{ miniature.points_value }}</span>
+        </div>
+        <br>
+        <div class="row">
+          <label>Movement:</label>
+          <span class="label-value">{{ miniature.movement }}</span>
+      </div>
+      <br>
+      <div class="row">
+        <label>Weapon Skill:</label>
+        <span class="label-value">{{ miniature.weapon_skill }}</span>
+      </div>
+      <br>
+      <div class="row">
+        <label>Ballistic Skill:</label>
+        <span class="label-value">{{ miniature.ballistic_skill }}</span>
+      </div>
+      <br>
+      <div class="row">
+        <label>Strength:</label>
+        <span class="label-value">{{ miniature.strength }}</span>
+      </div>
+      <br>
+      <div class="row">
+        <label>Toughness:</label>
+        <span class="label-value">{{ miniature.toughness }}</span>
+      </div>
+      <br>
+      <div class="row">
+        <label>Wounds:</label>
+        <span class="label-value">{{ miniature.wounds }}</span>
+      </div>
+      <br>
+      <div class="row">
+        <label>Attacks:</label>
+        <span class="label-value">{{ miniature.attacks }}</span>
+      </div>
+      <br>
+      <div class="row">
+        <label>Leadership:</label>
+        <span class="label-value">{{ miniature.leadership }}</span>
+      </div>
+      <br>
+      <div class="row">
+        <label>Save:</label>
+        <span class="label-value">{{ miniature.save }}</span>
+      </div>
+    </div>
+  </div>
+</div>

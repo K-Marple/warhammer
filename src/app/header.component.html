@@ -1,0 +1,19 @@
+<nav class="navbar navbar-default">
+    <div class="container">
+        <div class="navbar-header">
+            <h1 class="navbar-brand">Guide to Warhammer Minis</h1>
+        </div>
+        <div class="navbar">
+            <ul class="nav navbar-nav">
+                <li routerLinkActive="active" class="dropdown" warhammerDropdown>
+                    <a routerLink="/factions" class="dropdown-toggle">Factions <span class="caret"></span></a>
+                    <ul class="dropdown-menu">
+                        <li routerLinkActive="active"><a routerLink="/factions/:id" style="cursor:pointer;">Adeptus Mechanicus</a></li>
+                        <li routerLinkActive="active"><a routerLink="/factions/:id" style="cursor:pointer;">Tyranids</a></li>
+                    </ul>
+                </li>
+                <li><a href="https://www.warhammer.com/en-US/home" target="_blank" rel="noopener">Shop on Warhammer</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>

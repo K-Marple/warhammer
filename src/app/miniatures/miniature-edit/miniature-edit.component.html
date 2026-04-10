@@ -1,0 +1,215 @@
+<div class="panel panel-default">
+  <div class="panel-body">
+
+    <form id="miniature-edit" #f="ngForm" (ngSubmit)="onSubmit(f)">
+      <div class="row">
+        <div class="col-sm-12 form-group">
+          <label for="name">Miniature Name:</label>
+          <input
+            type="text"
+            id="name"
+            class="form-control"
+            size="120"
+            max="120"
+            name="name"
+            [ngModel]="miniature?.name"
+            #name="ngModel"
+            required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-sm-12 form-group">
+          <label for="img">Image:</label>
+          <input
+            type="text"
+            id="img"
+            class="form-control"
+            size="120"
+            max="255"
+            name="img"
+            [ngModel]="miniature?.img">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-sm-12 form-group">
+          <label for="own">Own:</label>
+          <div class="radio-group">
+            <label>
+              <input
+                type="radio"
+                id="own"
+                class="form-control"
+                size="120"
+                max="255"
+                name="own"
+                value="Own It!"
+                [ngModel]="miniature?.own">
+              I Own It!  
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-sm-12 form-group">
+          <label for="points_value">Points Value:</label>
+            <input
+              type="text"
+              id="points_value"
+              class="form-control"
+              size="150"
+              max="255"
+              name="points_value"
+              [ngModel]="miniature?.points_value">
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-sm-12 form-group">
+                <label for="movement">Movement:</label>
+          <input
+            type="text"
+            id="movement"
+            class="form-control"
+            size="150"
+            max="255"
+            name="movement"
+            [ngModel]="miniature?.movement">
+        </div>
+      </div>
+      
+      <div class="row">
+        <div class="col-sm-12 form-group">
+          <label for="weapon_skill">Weapon Skill:</label>
+          <input
+            type="text"
+            id="weapon_skill"
+            class="form-control"
+            size="150"
+            max="255"
+            name="weapon_skill"
+            [ngModel]="miniature?.weapon_skill">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-sm-12 form-group">
+          <label for="ballistic_skill">Ballistic Skill:</label>
+          <input
+            type="text"
+            id="ballistic_skill"
+            class="form-control"
+            size="150"
+            max="255"
+            name="ballistic_skill"
+            [ngModel]="miniature?.ballistic_skill">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-sm-12 form-group">
+          <label for="strength">Strength:</label>
+          <input
+            type="text"
+            id="strength"
+            class="form-control"
+            size="150"
+            max="255"
+            name="strength"
+            [ngModel]="miniature?.strength">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-sm-12 form-group">
+          <label for="toughness">Toughness:</label>
+          <input
+            type="text"
+            id="toughness"
+            class="form-control"
+            size="150"
+            max="255"
+            name="toughness"
+            [ngModel]="miniature?.toughness">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-sm-12 form-group">
+          <label for="wounds">Wounds:</label>
+          <input
+            type="text"
+            id="wounds"
+            class="form-control"
+            size="150"
+            max="255"
+            name="wounds"
+            [ngModel]="miniature?.wounds">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-sm-12 form-group">
+          <label for="attacks">Attacks:</label>
+          <input
+            type="text"
+            id="attacks"
+            class="form-control"
+            size="150"
+            max="255"
+            name="attacks"
+            [ngModel]="miniature?.attacks">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-sm-12 form-group">
+          <label for="leadership">Leadership:</label>
+          <input
+            type="text"
+            id="leadership"
+            class="form-control"
+            size="150"
+            max="255"
+            name="leadership"
+            [ngModel]="miniature?.leadership">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-sm-12 form-group">
+          <label for="save">Save:</label>
+          <input
+            type="text"
+            id="save"
+            class="form-control"
+            size="150"
+            max="255"
+            name="save"
+            [ngModel]="miniature?.save">
+        </div>
+      </div>
+
+      <div 
+        class="alert alert-danger"
+        *ngIf="name.invalid">
+          The Miniature Name is a required field.
+      </div>
+
+      <div class="row">
+        <div class="col-xs-12 btn-toolbar">
+          <button 
+            class="btn btn-success" 
+            type="submit" 
+            [disabled]="f.invalid">Save</button>
+          <button class="btn btn-primary" type="button" (click)="onCancel()">Cancel</button>
+        </div>
+      </div>
+
+    </form>
+
+  </div>
+</div>
+

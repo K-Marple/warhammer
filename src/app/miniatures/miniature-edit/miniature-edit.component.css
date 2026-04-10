@@ -1,0 +1,15 @@
+.radio-group {
+    display: flex;
+    gap: 5rem;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 01rem;
+}
+
+.radio-group input {
+    width: 2rem;
+    height: 2rem;
+}

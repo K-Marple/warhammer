@@ -1,0 +1,16 @@
+<div class="panel panel-default">
+  <div class="panel-heading">
+    <div class="row pad-left-right">
+      <span class="pull-left title">Factions</span>
+      <a [routerLink]="['new']" class="btn btn-success pull-right">Add Faction</a>
+    </div>
+  </div>
+  <div class="panel-body">
+    <div class="center-panel">
+      <warhammer-faction-item
+        *ngFor="let faction of factions; let i = index"
+        [faction]="faction"
+        [index]="i"></warhammer-faction-item>
+    </div>
+  </div>
+</div>
